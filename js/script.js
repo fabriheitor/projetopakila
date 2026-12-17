@@ -188,32 +188,6 @@ if (orderForm && orderNameInput && orderFlavorSelect) {
   });
 }
 
-// ---------- LIVE STORE HOURS STATUS (VARRE-SAI / BRT) ----------
-const storeStatusEl = document.getElementById('storeStatus');
-if (storeStatusEl) {
-  try {
-    const now = new Date();
-    const parts = new Intl.DateTimeFormat('pt-BR', {
-      timeZone: 'America/Sao_Paulo',
-      weekday: 'short',
-      hour: '2-digit',
-      minute: '2-digit',
-      hour12: false,
-    }).formatToParts(now);
-
-    const weekday = parts.find((p) => p.type === 'weekday')?.value || '';
-    const hour = Number(parts.find((p) => p.type === 'hour')?.value || 0);
-    const isSunday = weekday.toLowerCase().startsWith('dom');
-    const isOpen = !isSunday && hour >= 9 && hour < 18;
-
-    storeStatusEl.textContent = isOpen
-      ? 'Aberta agora, até 18h'
-      : 'Segunda a sábado, 9h–18h';
-  } catch {
-    storeStatusEl.textContent = 'Segunda a sábado, 9h–18h';
-  }
-}
-
 // ---------- CHOREOGRAPHED SECTION REVEALS ----------
 const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
