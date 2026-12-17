@@ -3,262 +3,454 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sorvetes Pakila — Varre-Sai, RJ</title>
+  <meta name="description" content="Sorvetes Pakila em Varre-Sai, RJ. Sorvetes artesanais de massa, picolés de fruta por R$ 2,00 e sabores sob encomenda pela família Fabri." />
+  <title>Sorvetes Pakila, Varre-Sai, RJ</title>
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <a href="#conteudo" class="skip-link">Ir para o conteúdo</a>
 
-  <!-- ========== HEADER / NAV ========== -->
-  <header class="header">
-    <div class="container header__inner">
-
-      <!-- Logo em texto (substitua pela imagem real quando quiser) -->
-      <a href="#" class="logo">
-        <span class="logo__coracoes">❤️❤️❤️</span>
-        <span class="logo__nome">Pakila</span>
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" id="topo">
+    <div class="frame site-header__inner">
+      <a href="#topo" class="brand" aria-label="Sorvetes Pakila, início">
+        <svg class="brand__hearts" width="42" height="16" viewBox="0 0 42 16" fill="none" aria-hidden="true">
+          <path d="M7 14.2C6.7 14.2 6.4 14.1 6.2 13.9C2.5 10.6 1 8.4 1 5.6C1 3.3 2.8 1.6 4.9 1.6C5.9 1.6 6.7 2.1 7 2.8C7.3 2.1 8.1 1.6 9.1 1.6C11.2 1.6 13 3.3 13 5.6C13 8.4 11.5 10.6 7.8 13.9C7.6 14.1 7.3 14.2 7 14.2Z" fill="currentColor" />
+          <path d="M21 14.2C20.7 14.2 20.4 14.1 20.2 13.9C16.5 10.6 15 8.4 15 5.6C15 3.3 16.8 1.6 18.9 1.6C19.9 1.6 20.7 2.1 21 2.8C21.3 2.1 22.1 1.6 23.1 1.6C25.2 1.6 27 3.3 27 5.6C27 8.4 25.5 10.6 21.8 13.9C21.6 14.1 21.3 14.2 21 14.2Z" fill="currentColor" />
+          <path d="M35 14.2C34.7 14.2 34.4 14.1 34.2 13.9C30.5 10.6 29 8.4 29 5.6C29 3.3 30.8 1.6 32.9 1.6C33.9 1.6 34.7 2.1 35 2.8C35.3 2.1 36.1 1.6 37.1 1.6C39.2 1.6 41 3.3 41 5.6C41 8.4 39.5 10.6 35.8 13.9C35.6 14.1 35.3 14.2 35 14.2Z" fill="currentColor" />
+        </svg>
+        <span class="brand__name">Sorvetes Pakila</span>
       </a>
 
-      <!-- Nav desktop -->
-      <nav class="nav" aria-label="Menu principal">
-        <ul class="nav__list">
+      <nav class="site-nav" aria-label="Menu principal">
+        <ul class="site-nav__list">
           <li><a href="#sabores">Sabores</a></li>
-          <li><a href="#sobre">Nossa história</a></li>
+          <li><a href="#picoles">Picolés</a></li>
+          <li><a href="#sobre">História</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
 
-      <!-- Botão hambúrguer mobile -->
-      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="site-header__actions">
+        <a href="#contato" class="btn btn--nav">Pedir agora</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
 
-    <!-- Menu mobile -->
-    <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
-      <ul>
-        <li><a href="#sabores" class="mobile-link">Sabores</a></li>
-        <li><a href="#sobre" class="mobile-link">Nossa história</a></li>
-        <li><a href="#contato" class="mobile-link">Contato</a></li>
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile" hidden>
+      <ul class="frame mobile-drawer__list">
+        <li><a href="#sabores" class="mobile-drawer__link">Sabores</a></li>
+        <li><a href="#picoles" class="mobile-drawer__link">Picolés</a></li>
+        <li><a href="#sobre" class="mobile-drawer__link">História</a></li>
+        <li><a href="#contato" class="mobile-drawer__link">Contato</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- ========== HERO ========== -->
-  <section class="hero">
-    <div class="container hero__inner">
-      <div class="hero__text">
-        <p class="hero__tag">Varre-Sai • Rio de Janeiro</p>
-        <h1 class="hero__titulo">
-          A sorveteria dos <br />
-          <span class="hero__destaque">três corações!</span>
-        </h1>
-        <p class="hero__sub">
-          Sabores fresquinhos feitos com amor para toda a família.
-          Venha se refrescar na Pakila!
-        </p>
-        <div class="hero__btns">
-          <a href="#sabores" class="btn btn--primario">Ver sabores</a>
-          <a href="#contato" class="btn btn--secundario">Como chegar</a>
+  <main id="conteudo">
+    <!-- ========== HERO: LINE-UP ON AN ARC ========== -->
+    <section class="hero" id="hero" data-flavor="morango">
+      <div class="frame hero__top">
+        <div class="hero__copy">
+          <h1 class="hero__title" data-reveal="line">O sorvete dos<br />três corações</h1>
+          <p class="hero__lead" data-reveal="fade">
+            Sorveteria familiar em Varre-Sai, RJ. Massas batidas na fábrica com fruta e calda artesanal, além de picolés a R$&nbsp;2,00.
+          </p>
+        </div>
+        <div class="hero__cta-wrap" data-reveal="fade">
+          <a href="#sabores" class="btn btn--primary">Ver sabores</a>
         </div>
       </div>
 
-      <div class="hero__deco" aria-hidden="true">
-        <img src="fotos/logo.jpeg" alt="Logo Sorvetes Pakila" class="hero__logo-img" />
+      <div class="hero__stage">
+        <div class="arc-track" id="arcTrack" role="listbox" aria-label="Sabores em destaque na fábrica" tabindex="0">
+          <button
+            type="button"
+            class="arc-item"
+            role="option"
+            aria-selected="false"
+            data-flavor-id="abacaxi-ao-vinho"
+            data-name="Abacaxi ao Vinho"
+            data-fact="Massa suave com pedacinhos de abacaxi e redução de vinho."
+            data-bg="#4A1935"
+          >
+            <img src="fotos/abacaxi_ao_vinho.jpeg" alt="Sorvete de Abacaxi ao Vinho com pedaços da fruta" width="900" height="1200" />
+          </button>
+
+          <button
+            type="button"
+            class="arc-item is-active"
+            role="option"
+            aria-selected="true"
+            data-flavor-id="morango"
+            data-name="Morango"
+            data-fact="Morangos frescos e calda natural de fruta, batidos na fábrica."
+            data-bg="#7A1F33"
+          >
+            <img src="fotos/morango.jpeg" alt="Sorvete de Morango com calda de fruta na caixa da fábrica" width="900" height="1200" />
+          </button>
+
+          <button
+            type="button"
+            class="arc-item"
+            role="option"
+            aria-selected="false"
+            data-flavor-id="torta-alema"
+            data-name="Torta Alemã"
+            data-fact="Creme amanteigado mesclado com calda intensa de chocolate."
+            data-bg="#2E211B"
+          >
+            <img src="fotos/torta_alema.jpeg" alt="Sorvete de Torta Alemã mesclado com chocolate" width="1200" height="1600" />
+          </button>
+
+          <button
+            type="button"
+            class="arc-item"
+            role="option"
+            aria-selected="false"
+            data-flavor-id="banana-flambada"
+            data-name="Banana Flambada"
+            data-fact="Doce caseiro de banana caramelizada em massa cremosa."
+            data-bg="#5C3515"
+          >
+            <img src="fotos/banana_flambada.jpeg" alt="Sorvete de Banana Flambada com caramelo" width="900" height="1200" />
+          </button>
+        </div>
+
+        <div class="frame hero__caption" aria-live="polite">
+          <p class="hero__item-name" id="arcItemName">Morango</p>
+          <p class="hero__item-fact" id="arcItemFact">Morangos frescos e calda natural de fruta, batidos na fábrica.</p>
+        </div>
       </div>
 
-  </section>
+      <div class="frame hero__mobile-cta">
+        <a href="#sabores" class="btn btn--primary btn--full">Ver sabores</a>
+      </div>
+    </section>
 
-  <!-- ========== SABORES ========== -->
-  <section class="sabores" id="sabores">
-  <div class="container">
-    <h2 class="section-titulo">Nossos Sabores</h2>
-    <p class="section-sub">Sempre visando a qualidade dos ingredientes e a melhor forma de te atender!🍦❤️❤️❤️</p>
-
-    <!-- SORVETES -->
-    <h3 class="subsecao-titulo">🍦 Sorvetes</h3>
-    <div class="sabores__grid">
-
-      <article class="card">
-        <div class="card__icone">
-          <img src="fotos/morango.jpeg" alt="Sorvete de Morango" />
+    <!-- ========== SECTION 1: SHOWCASE (FRAME RUN, ONE LIFTED + DRAG ROW) ========== -->
+    <section class="showcase" id="sabores">
+      <div class="frame showcase__grid">
+        <div class="showcase__aside">
+          <div class="showcase__head">
+            <h2 class="section-heading" data-reveal="line">Nossos sorvetes</h2>
+            <a href="#contato" class="text-link" data-reveal="fade">Encomendar sabor especial</a>
+          </div>
+          <div class="showcase__notes" data-reveal="fade">
+            <p>Cada lote sai da nossa produção em Varre-Sai com frutas selecionadas e mesclas generosas de calda.</p>
+            <p>Escolha qualquer sabor abaixo para preparar o seu pedido direto pelo WhatsApp.</p>
+          </div>
         </div>
-        <h3 class="card__nome">Morango</h3>
-        <p class="card__desc">Morangos frescos e naturais, cremosos e cheios de sabor.</p>
-      </article>
 
-      <article class="card">
-        <div class="card__icone">
-          <img src="fotos/torta_alema.jpeg" alt="Sorvete de Torta Alemã" />
+        <div class="showcase__run" id="dragRow" aria-label="Galeria de sabores de sorvete">
+          <article class="specimen specimen--lifted" data-reveal="rise">
+            <div class="specimen__frame specimen__frame--rose">
+              <img src="fotos/morango.jpeg" alt="Sorvete de Morango da Pakila recém-batido" width="900" height="1200" loading="lazy" />
+            </div>
+            <div class="specimen__meta">
+              <span class="specimen__name">Morango</span>
+              <span class="specimen__fact">Fruta natural</span>
+            </div>
+          </article>
+
+          <article class="specimen" data-reveal="rise">
+            <div class="specimen__frame specimen__frame--cocoa">
+              <img src="fotos/torta_alema.jpeg" alt="Sorvete de Torta Alemã com mescla de chocolate" width="1200" height="1600" loading="lazy" />
+            </div>
+            <div class="specimen__meta">
+              <span class="specimen__name">Torta Alemã</span>
+              <span class="specimen__fact">Creme e chocolate</span>
+            </div>
+          </article>
+
+          <article class="specimen" data-reveal="rise">
+            <div class="specimen__frame specimen__frame--amber">
+              <img src="fotos/banana_flambada.jpeg" alt="Sorvete de Banana Flambada com caramelo" width="900" height="1200" loading="lazy" />
+            </div>
+            <div class="specimen__meta">
+              <span class="specimen__name">Banana Flambada</span>
+              <span class="specimen__fact">Caramelo caseiro</span>
+            </div>
+          </article>
+
+          <article class="specimen" data-reveal="rise">
+            <div class="specimen__frame specimen__frame--wine">
+              <img src="fotos/abacaxi_ao_vinho.jpeg" alt="Sorvete de Abacaxi ao Vinho com pedaços de fruta" width="900" height="1200" loading="lazy" />
+            </div>
+            <div class="specimen__meta">
+              <span class="specimen__name">Abacaxi ao Vinho</span>
+              <span class="specimen__fact">Pedaços da fruta</span>
+            </div>
+          </article>
         </div>
-        <h3 class="card__nome">Torta Alemã</h3>
-        <p class="card__desc">Perfeito para quem ama um sabor amanteigado.</p>
-      </article>
+      </div>
+    </section>
 
-      <article class="card">
-        <div class="card__icone">
-          <img src="fotos/banana_flambada.jpeg" alt="Sorvete de Banana flambada" />
+    <!-- ========== SECTION 2: LIST (OBJECT RIDING DOWN THE SCHEDULE) ========== -->
+    <section class="schedule" id="picoles">
+      <div class="frame schedule__header">
+        <h2 class="schedule__title" data-reveal="line">
+          <span>Picolés</span>
+          <span class="schedule__title-gap" aria-hidden="true"></span>
+          <span>da casa</span>
+        </h2>
+        <div class="schedule__mobile-emblem">
+          <img src="fotos/logo.jpeg" alt="Emblema dos três corações Sorvetes Pakila" width="400" height="400" loading="lazy" />
         </div>
-        <h3 class="card__nome">Banana Flambada</h3>
-        <p class="card__desc">Sabor autêntico para quem aprecia um doce de banana.</p>
-      </article>
-
-      <article class="card">
-        <div class="card__icone">
-          <img src="fotos/abacaxi_ao_vinho.jpeg" alt="Sorvete de Abacaxi ao vinho" />
-        </div>
-        <h3 class="card__nome">Abacaxi ao vinho</h3>
-        <p class="card__desc">Cremoso e suave, com pedacinhos de abacaxi e a intensidade do vinho.</p>
-      </article>
-
-    </div>
-
-    <!-- PICOLÉS -->
-    <h3 class="subsecao-titulo">🍡 Picolés</h3>
-    <div class="sabores__grid">
-
-      <article class="card">
-        <div class="card__icone">🍓</div>
-        <h3 class="card__nome">Morango</h3>
-        <p class="card__desc">Picolé de morango natural, gelado e refrescante.</p>
-        <span class="card__preco">R$ 2,00</span>
-      </article>
-
-      <article class="card">
-        <div class="card__icone">🍫</div>
-        <h3 class="card__nome">Chocolate</h3>
-        <p class="card__desc">Picolé de chocolate mais aclamado da região!</p>
-        <span class="card__preco">R$ 2,00</span>
-      </article>
-
-      <article class="card">
-        <div class="card__icone">🥥</div>
-        <h3 class="card__nome">Coco com Abacaxi</h3>
-        <p class="card__desc">Combinação tropical que refresca e surpreende.</p>
-        <span class="card__preco">R$ 2,00</span>
-      </article>
-
-      <article class="card">
-        <div class="card__icone">🍋</div>
-        <h3 class="card__nome">Limão</h3>
-        <p class="card__desc">Cítrico e gelado, perfeito para o calor.</p>
-        <span class="card__preco">R$ 2,00</span>
-      </article>
-
-    </div>
-
-    <p class="sabores__obs">
-     Também fazemos sabores sobre encomenda! Venha conferir ou nos chame no WhatsApp.
-    </p>
-  </div>
-</section>
-
-  <!-- ========== DIVISOR DE CORAÇÕES ========== -->
-  <div class="divisor" aria-hidden="true">
-    <span>❤️</span><span>🍦</span><span>❤️</span>
-  </div>
-
-  <!-- ========== SOBRE ========== -->
-  <section class="sobre" id="sobre">
-    <div class="container sobre__inner">
-
-      <div class="sobre__logo-wrap" aria-hidden="true">
-        <img src="fotos/logo.jpeg" alt="Logo Sorvetes Pakila" class="sobre__logo-img" />
       </div>
 
-      <div class="sobre__texto">
-        <h2 class="section-titulo texto-esquerda">Nossa história</h2>
-        <p>
-          A Pakila nasceu de um sonho simples: oferecer sorvetes gostosos e acessíveis para todos os cidadãos de Varre-Sai e região.
-        </p>
-        <p>
-          Os três corações da nossa logo representam os três pilares que guiam tudo que fazemos: <strong>amor, qualidade e família</strong>. Os corações também representam os 3 filhos do fundador (José Geraldo Fabri) com sua esposa (Marlene Abib de Oliveira Fabri), os corações são Paula(PA), Cristiane - apelidada de kiki(KI), e Lauro(LA), respectivamente.
-        </p>
-        <p>
-          Somos o sorvete dos três corações — e o seu coração também faz parte disso! 💙
-        </p>
-      </div>
+      <div class="frame schedule__body">
+        <div class="schedule__rider" aria-hidden="true">
+          <img src="fotos/logo.jpeg" alt="" width="240" height="240" loading="lazy" />
+        </div>
 
-    </div>
-  </section>
-
-  <!-- ========== CONTATO ========== -->
-  <section class="contato" id="contato">
-    <div class="container contato__inner">
-
-      <div class="contato__info">
-        <h2 class="section-titulo branco">Venha nos visitar</h2>
-        <ul class="contato__lista">
-          <li>
-            <span class="contato__icon">📍</span>
-            Rua Felicíssimo Faria Salgado — Varre-Sai, RJ
+        <ul class="schedule__rows">
+          <li class="schedule__row" data-reveal="row">
+            <div class="schedule__left">
+              <p class="schedule__name">Morango</p>
+              <p class="schedule__note">Picolé de morango natural, gelado e refrescante.</p>
+            </div>
+            <div class="schedule__right">
+              <p class="schedule__price">R$&nbsp;2,00</p>
+              <p class="schedule__meta">Na loja todos os dias</p>
+            </div>
           </li>
-          <li>
-            <span class="contato__icon">📱</span>
-            (22) 99719-5013 / (22) 99816-0949 
+
+          <li class="schedule__row schedule__row--accent" data-reveal="row">
+            <div class="schedule__left">
+              <p class="schedule__name">Chocolate</p>
+              <p class="schedule__note">O picolé de chocolate mais aclamado da região.</p>
+            </div>
+            <div class="schedule__right">
+              <p class="schedule__price">R$&nbsp;2,00</p>
+              <p class="schedule__meta">Favorito da cidade</p>
+            </div>
           </li>
-          <li>
-            <span class="contato__icon">🕐</span>
-            Segunda a sábado: 9h – 18h
+
+          <li class="schedule__row" data-reveal="row">
+            <div class="schedule__left">
+              <p class="schedule__name">Coco com Abacaxi</p>
+              <p class="schedule__note">Combinação tropical de coco cremoso e fruta fresca.</p>
+            </div>
+            <div class="schedule__right">
+              <p class="schedule__price">R$&nbsp;2,00</p>
+              <p class="schedule__meta">Na loja todos os dias</p>
+            </div>
           </li>
-          <li>
-            <span class="contato__icon">📸</span>
-            <a href="https://www.instagram.com/sorveteriapakila/" target="_blank" rel="noopener">
-              @sorveteriapakila
-            </a>
+
+          <li class="schedule__row" data-reveal="row">
+            <div class="schedule__left">
+              <p class="schedule__name">Limão</p>
+              <p class="schedule__note">Cítrico e leve, perfeito para o calor de Varre-Sai.</p>
+            </div>
+            <div class="schedule__right">
+              <p class="schedule__price">R$&nbsp;2,00</p>
+              <p class="schedule__meta">Na loja todos os dias</p>
+            </div>
+          </li>
+
+          <li class="schedule__row" data-reveal="row">
+            <div class="schedule__left">
+              <p class="schedule__name">Sabores sob encomenda</p>
+              <p class="schedule__note">Caixas e potes preparados sob pedido para festas e família.</p>
+            </div>
+            <div class="schedule__right">
+              <p class="schedule__price">Sob consulta</p>
+              <p class="schedule__meta">Pedido pelo WhatsApp</p>
+            </div>
           </li>
         </ul>
-
-        <a
-          href="https://wa.me/5522998160949?text=Olá!%20Vi%20o%20site%20da%20Pakila%20e%20quero%20saber%20mais%20sobre%20os%20sabores!"
-          class="btn btn--whatsapp"
-          target="_blank"
-          rel="noopener"
-        >
-          💬 Chamar no WhatsApp
-        </a>
       </div>
+    </section>
 
-      <div class="contato__mapa">
-        <!--
-          PARA USAR O MAPA REAL:
-          1. Acesse maps.google.com
-          2. Pesquise o endereço
-          3. Clique em "Compartilhar" > "Incorporar um mapa"
-          4. Cole o código <iframe> aqui no lugar deste bloco
-        -->
-        <div class="mapa-placeholder">
-          <span>🗺️</span>
-          <p>Rua Felicíssimo Faria Salgado</p>
-          <p>Varre-Sai — RJ</p>
-          <a
-            href="https://www.google.com/maps/search/Rua+Felicíssimo+Faria+Salgado,+Varre-Sai,+RJ"
-            target="_blank"
-            rel="noopener"
-            class="btn btn--mapa"
-          >
-            Abrir no Google Maps
-          </a>
+    <!-- ========== SECTION 3: ABOUT (TEAM ON COLOUR TILES: PA, KI, LA) ========== -->
+    <section class="story" id="sobre">
+      <div class="frame">
+        <h2 class="section-heading story__heading" data-reveal="line">Nossa história</h2>
+
+        <div class="story__tiles">
+          <article class="heart-tile" data-reveal="rise">
+            <div class="heart-tile__surface heart-tile__surface--red" aria-hidden="true">
+              <svg class="heart-tile__mark" viewBox="0 0 180 100" role="img" aria-label="PA">
+                <text x="90" y="76" text-anchor="middle" fill="currentColor" font-family="Switzer, sans-serif" font-weight="600" font-size="82" letter-spacing="-4">PA</text>
+              </svg>
+            </div>
+            <p class="heart-tile__name">Paula</p>
+            <p class="heart-tile__role">Primeiro coração, amor em cada receita</p>
+          </article>
+
+          <article class="heart-tile" data-reveal="rise">
+            <div class="heart-tile__surface heart-tile__surface--blue" aria-hidden="true">
+              <svg class="heart-tile__mark" viewBox="0 0 180 100" role="img" aria-label="KI">
+                <text x="90" y="76" text-anchor="middle" fill="currentColor" font-family="Switzer, sans-serif" font-weight="600" font-size="82" letter-spacing="-4">KI</text>
+              </svg>
+            </div>
+            <p class="heart-tile__name">Cristiane (Kiki)</p>
+            <p class="heart-tile__role">Segundo coração, qualidade nos ingredientes</p>
+          </article>
+
+          <article class="heart-tile" data-reveal="rise">
+            <div class="heart-tile__surface heart-tile__surface--wine" aria-hidden="true">
+              <svg class="heart-tile__mark" viewBox="0 0 180 100" role="img" aria-label="LA">
+                <text x="90" y="76" text-anchor="middle" fill="currentColor" font-family="Switzer, sans-serif" font-weight="600" font-size="82" letter-spacing="-4">LA</text>
+              </svg>
+            </div>
+            <p class="heart-tile__name">Lauro</p>
+            <p class="heart-tile__role">Terceiro coração, família reunida</p>
+          </article>
+
+          <article class="heart-tile" data-reveal="rise">
+            <div class="heart-tile__surface heart-tile__surface--cream">
+              <img src="fotos/logo.jpeg" alt="Logo oficial Sorvetes Pakila com os três corações PA, KI e LA" width="600" height="600" loading="lazy" />
+            </div>
+            <p class="heart-tile__name">José Geraldo e Marlene Fabri</p>
+            <p class="heart-tile__role">Fundadores da Pakila em Varre-Sai, RJ</p>
+          </article>
+        </div>
+
+        <div class="story__text" data-reveal="fade">
+          <p>
+            A Pakila nasceu de um sonho simples: oferecer sorvetes gostosos e acessíveis para todos os moradores de Varre-Sai e região.
+          </p>
+          <p>
+            Os três corações da marca representam amor, qualidade e família. Eles carregam as iniciais dos três filhos de José Geraldo Fabri e Marlene Abib de Oliveira Fabri: Paula (PA), Cristiane, apelidada de Kiki (KI), e Lauro (LA).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 4: CONTACT (PHOTO STRIP + THREE-CELL ORDER BAR) ========== -->
+    <section class="contact" id="contato">
+      <div class="strip-wrap" aria-hidden="true">
+        <div class="strip-track">
+          <figure class="strip-photo"><img src="fotos/morango.jpeg" alt="" width="300" height="400" loading="lazy" /></figure>
+          <figure class="strip-photo"><img src="fotos/torta_alema.jpeg" alt="" width="400" height="400" loading="lazy" /></figure>
+          <figure class="strip-photo"><img src="fotos/banana_flambada.jpeg" alt="" width="450" height="300" loading="lazy" /></figure>
+          <figure class="strip-photo"><img src="fotos/abacaxi_ao_vinho.jpeg" alt="" width="300" height="400" loading="lazy" /></figure>
+          <figure class="strip-photo"><img src="fotos/logo.jpeg" alt="" width="400" height="400" loading="lazy" /></figure>
+          <figure class="strip-photo"><img src="fotos/morango.jpeg" alt="" width="450" height="300" loading="lazy" /></figure>
         </div>
       </div>
 
-    </div>
-  </section>
+      <div class="frame contact__body">
+        <h2 class="section-heading section-heading--light" data-reveal="line">Venha nos visitar</h2>
 
-  <!-- ========== RODAPÉ ========== -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p class="footer__logo">❤️❤️❤️ Sorvetes Pakila</p>
-      <p class="footer__sub">O sorvete dos três corações — Varre-Sai, RJ</p>
-      <a href="https://www.instagram.com/sorveteriapakila/" target="_blank" rel="noopener" class="footer__insta">
-        📸 @sorveteriapakila
+        <form class="order-bar" id="orderForm" action="https://wa.me/5522998160949" method="get" target="_blank" rel="noopener">
+          <div class="order-bar__cell">
+            <label for="orderName" class="sr-only">Seu nome</label>
+            <input
+              id="orderName"
+              name="nome"
+              type="text"
+              placeholder="Seu nome"
+              autocomplete="name"
+              required
+            />
+          </div>
+          <div class="order-bar__cell">
+            <label for="orderFlavor" class="sr-only">Escolha um sabor ou pedido</label>
+            <select id="orderFlavor" name="sabor">
+              <option value="Sorvete de Morango">Sorvete de Morango</option>
+              <option value="Sorvete de Torta Alemã">Sorvete de Torta Alemã</option>
+              <option value="Sorvete de Banana Flambada">Sorvete de Banana Flambada</option>
+              <option value="Sorvete de Abacaxi ao Vinho">Sorvete de Abacaxi ao Vinho</option>
+              <option value="Picolés variados (R$ 2,00)">Picolés variados (R$ 2,00)</option>
+              <option value="Sabor sob encomenda">Sabor sob encomenda</option>
+            </select>
+          </div>
+          <button type="submit" class="order-bar__submit">Pedir no WhatsApp</button>
+        </form>
+
+        <div class="order-bar__notes">
+          <p>Envia sua escolha pronta direto para o WhatsApp da loja.</p>
+          <p>Segunda a sábado, 9h às 18h.</p>
+        </div>
+
+        <div class="contact__details" data-reveal="fade">
+          <div class="contact__col">
+            <p class="contact__label">Endereço</p>
+            <p class="contact__value">Rua Felicíssimo Faria Salgado, Varre-Sai, RJ</p>
+            <a
+              href="https://www.google.com/maps/search/Rua+Felicíssimo+Faria+Salgado,+Varre-Sai,+RJ"
+              target="_blank"
+              rel="noopener"
+              class="contact__link"
+            >Abrir no Google Maps</a>
+          </div>
+
+          <div class="contact__col">
+            <p class="contact__label">Telefones</p>
+            <p class="contact__value"><a href="tel:+5522997195013">(22) 99719-5013</a></p>
+            <p class="contact__value"><a href="tel:+5522998160949">(22) 99816-0949</a></p>
+          </div>
+
+          <div class="contact__col">
+            <p class="contact__label">Funcionamento</p>
+            <p class="contact__value">Segunda a sábado</p>
+            <p class="contact__value">9h às 18h</p>
+          </div>
+
+          <div class="contact__col">
+            <p class="contact__label">Instagram</p>
+            <p class="contact__value">
+              <a href="https://www.instagram.com/sorveteriapakila/" target="_blank" rel="noopener" class="contact__link">@sorveteriapakila</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== SECTION 5: FOOTER OF TILES ========== -->
+  <footer class="footer-board">
+    <div class="footer-board__grid">
+      <div class="tile tile--statement">
+        <p class="tile__lead">O sorvete dos três corações, feito pela família Fabri em Varre-Sai.</p>
+        <p class="tile__small">© 2026 Sorvetes Pakila. Fotos da própria fábrica.</p>
+      </div>
+
+      <nav class="tile tile--nav" aria-label="Navegação do rodapé">
+        <ul>
+          <li><a href="#sabores">Sabores</a></li>
+          <li><a href="#picoles">Picolés</a></li>
+          <li><a href="#sobre">História</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="tile tile--hours">
+        <p class="tile__body">Varre-Sai, RJ</p>
+        <p class="tile__small" id="storeStatus">Segunda a sábado, 9h–18h</p>
+      </div>
+
+      <div class="tile tile--social">
+        <p class="tile__small">Redes e loja</p>
+        <a href="https://www.instagram.com/sorveteriapakila/" target="_blank" rel="noopener" class="tile__link">@sorveteriapakila</a>
+      </div>
+
+      <div class="tile tile--wordmark">
+        <p class="tile__wordmark">PAKILA</p>
+      </div>
+
+      <a
+        href="https://wa.me/5522998160949?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Pakila%20e%20quero%20saber%20mais%20sobre%20os%20sabores!"
+        target="_blank"
+        rel="noopener"
+        class="tile tile--accent"
+      >
+        <span class="tile__accent-title">Chamar no<br />WhatsApp</span>
+        <svg class="tile__arrow" width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path d="M10 34L34 10M34 10H14M34 10V30" stroke="currentColor" stroke-width="4" stroke-linecap="square" />
+        </svg>
       </a>
-      <p class="footer__copy">© 2025 Sorvetes Pakila. Feito com ❤️</p>
     </div>
   </footer>
 

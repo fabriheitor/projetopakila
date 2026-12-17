@@ -1,0 +1,2357 @@
+{
+ "url": "index.html",
+ "at": "2026-12-17T19:12:45.854Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    1,
+    0.38,
+    1,
+    0.62,
+    0.8,
+    0.93
+   ],
+   "motion": {
+    "elements": 24,
+    "css": 0,
+    "transitions": 24,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5174,
+     "screens": 5.7,
+     "words": 392,
+     "img": 17,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 16,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "abacaxi_ao_vinho.jpeg",
+      "morango.jpeg",
+      "torta_alema.jpeg",
+      "banana_flambada.jpeg",
+      "morango.jpeg",
+      "torta_alema.jpeg",
+      "banana_flambada.jpeg",
+      "abacaxi_ao_vinho.jpeg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "O sorvete dos três corações",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 84,
+     "vw": 5.8,
+     "font": "Switzer",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.96,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.47,
+     "top": 124,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "O sorvete dos três corações",
+     "words": 5,
+     "lines": 2,
+     "size": 84,
+     "font": "Switzer"
+    },
+    "headings": [
+     {
+      "text": "O sorvete dos três corações",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 84,
+      "vw": 5.8,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 124,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Morango",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 794,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Nossos sorvetes",
+      "words": 2,
+      "chars": 15,
+      "lines": 2,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.23,
+      "top": 1082,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Picolés da casa",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 1936,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Morango",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 2075,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "R$ 2,00",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 2077,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Chocolate",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 2195,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "R$ 2,00",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 2197,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Coco com Abacaxi",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 2314,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "R$ 2,00",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 2316,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Limão",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 2434,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "R$ 2,00",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 2436,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Sabores sob encomenda",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 2553,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Sob consulta",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 2555,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Nossa história",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 2966,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Venha nos visitar",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 4105,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "O sorvete dos três corações, feito pela família Fabri em Varre-Sai.",
+      "words": 11,
+      "chars": 67,
+      "lines": 2,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.4,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 4692,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Chamar no WhatsApp",
+      "words": 3,
+      "chars": 18,
+      "lines": 2,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.33,
+      "top": 4886,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "PAKILA",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 84,
+      "vw": 5.8,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 4984,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 19,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 13,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Switzer",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      17,
+      28,
+      60,
+      84
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Switzer",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": -0.005,
+      "contrast": 7.7
+     },
+     "measureChars": 79,
+     "max": {
+      "size": 84,
+      "vw": 5.8,
+      "font": "Switzer",
+      "text": "O sorvete dostrês corações"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.04,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f4f2",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.08,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#7a1f33",
+       "top": 72,
+       "hsl": {
+        "h": 347,
+        "s": 0.59,
+        "l": 0.3
+       }
+      },
+      {
+       "color": "#f4f4f2",
+       "top": 924,
+       "hsl": {
+        "h": 60,
+        "s": 0.08,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#16377e",
+       "top": 1778,
+       "hsl": {
+        "h": 221,
+        "s": 0.7,
+        "l": 0.29
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#141e33",
+       "share": 0.29
+      },
+      {
+       "color": "#d5e1fb",
+       "share": 0.27
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.22
+      },
+      {
+       "color": "#475066",
+       "share": 0.22
+      },
+      {
+       "color": "#f4f4f2",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#c82323",
+      "hsl": {
+       "h": 0,
+       "s": 0.7,
+       "l": 0.46
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 3,
+     "radius": 0,
+     "height": 45,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Ir para o conteúdo",
+      "Pedir agora",
+      "Ver sabores"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 9,
+     "roundedMedia": 1,
+     "mediaRadius": 50,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.13
+     }
+    ],
+    "nav": {
+     "links": 6,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "switzer"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 5174,
+    "margins": {
+     "left": 32,
+     "right": 45
+    },
+    "sections": [
+     {
+      "sel": "section#hero.hero",
+      "tag": "section",
+      "top": 72,
+      "height": 852,
+      "words": 37,
+      "media": 4,
+      "middle": 121,
+      "heading": {
+       "text": "O sorvete dos",
+       "size": 84,
+       "tag": "h1"
+      },
+      "left": 32,
+      "right": 0,
+      "textLeft": 32,
+      "textRight": 60,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sabores.showcase",
+      "tag": "section",
+      "top": 924,
+      "height": 854,
+      "words": 55,
+      "media": 4,
+      "middle": 26,
+      "heading": {
+       "text": "Nossos sorvetes",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 46,
+      "textLeft": 32,
+      "textRight": 53,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#picoles.schedule",
+      "tag": "section",
+      "top": 1778,
+      "height": 1029,
+      "words": 86,
+      "media": 1,
+      "middle": 190,
+      "heading": {
+       "text": "Picolés",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 60,
+      "right": 60,
+      "textLeft": 60,
+      "textRight": 60,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sobre.story",
+      "tag": "section",
+      "top": 2807,
+      "height": 1028,
+      "words": 90,
+      "media": 4,
+      "middle": 64,
+      "heading": {
+       "text": "Nossa história",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 45,
+      "textLeft": 32,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contato.contact",
+      "tag": "section",
+      "top": 3835,
+      "height": 826,
+      "words": 47,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Venha nos visitar",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 32,
+      "textRight": 183,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer-board",
+      "tag": "footer",
+      "top": 4660,
+      "height": 514,
+      "words": 38,
+      "media": 0,
+      "middle": 253,
+      "heading": {
+       "text": "PAKILA",
+       "size": 84,
+       "tag": "p"
+      },
+      "left": 32,
+      "right": 193,
+      "textLeft": 32,
+      "textRight": 193,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "O sorvete dos três corações",
+      "size": 84,
+      "top": 124,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 32,
+      "n": 9
+     },
+     {
+      "x": 736,
+      "n": 1
+     },
+     {
+      "x": 830,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 11,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 540,
+     "y": 120,
+     "w": 720,
+     "h": 240
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    1,
+    0.69,
+    0.75,
+    0.77,
+    0.65,
+    1,
+    0.93
+   ],
+   "motion": {
+    "elements": 24,
+    "css": 0,
+    "transitions": 24,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 6641,
+     "screens": 6.5,
+     "words": 392,
+     "img": 17,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "abacaxi_ao_vinho.jpeg",
+      "morango.jpeg",
+      "torta_alema.jpeg",
+      "banana_flambada.jpeg",
+      "morango.jpeg",
+      "torta_alema.jpeg",
+      "banana_flambada.jpeg",
+      "abacaxi_ao_vinho.jpeg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "O sorvete dos três corações",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 57.9,
+     "vw": 7.5,
+     "font": "Switzer",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.96,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.53,
+     "top": 104,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "O sorvete dos três corações",
+     "words": 5,
+     "lines": 2,
+     "size": 57.9,
+     "font": "Switzer"
+    },
+    "headings": [
+     {
+      "text": "O sorvete dos três corações",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 57.9,
+      "vw": 7.5,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 104,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Nossos sorvetes",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 43.9,
+      "vw": 5.7,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 1120,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Picolés da casa",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 43.9,
+      "vw": 5.7,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 2618,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nossa história",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 43.9,
+      "vw": 5.7,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 3670,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Venha nos visitar",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 43.9,
+      "vw": 5.7,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 5353,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "PAKILA",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 57.9,
+      "vw": 7.5,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 6465,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Switzer",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      17,
+      25,
+      44,
+      58
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Switzer",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": -0.005,
+      "contrast": 7.7
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 57.9,
+      "vw": 7.5,
+      "font": "Switzer",
+      "text": "O sorvete dostrês corações"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.04,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f4f2",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.08,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#7a1f33",
+       "top": 72,
+       "hsl": {
+        "h": 347,
+        "s": 0.59,
+        "l": 0.3
+       }
+      },
+      {
+       "color": "#f4f4f2",
+       "top": 1024,
+       "hsl": {
+        "h": 60,
+        "s": 0.08,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#ead8dc",
+       "top": 1349,
+       "hsl": {
+        "h": 347,
+        "s": 0.3,
+        "l": 0.88
+       }
+      },
+      {
+       "color": "#16377e",
+       "top": 2522,
+       "hsl": {
+        "h": 221,
+        "s": 0.7,
+        "l": 0.29
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#141e33",
+       "share": 0.29
+      },
+      {
+       "color": "#d5e1fb",
+       "share": 0.27
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.22
+      },
+      {
+       "color": "#475066",
+       "share": 0.22
+      },
+      {
+       "color": "#f4f4f2",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#c82323",
+      "hsl": {
+       "h": 0,
+       "s": 0.7,
+       "l": 0.46
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 3,
+     "radius": 0,
+     "height": 45,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Ir para o conteúdo",
+      "Pedir agora",
+      "Ver sabores"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 8,
+     "roundedMedia": 1,
+     "mediaRadius": 50,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 5917
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.22
+     }
+    ],
+    "nav": {
+     "links": 6,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "switzer"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 6641,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section#hero.hero",
+      "tag": "section",
+      "top": 72,
+      "height": 952,
+      "words": 37,
+      "media": 4,
+      "middle": 366,
+      "heading": {
+       "text": "O sorvete dos",
+       "size": 58,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 20,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sabores.showcase",
+      "tag": "section",
+      "top": 1024,
+      "height": 1498,
+      "words": 55,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "Nossos sorvetes",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#picoles.schedule",
+      "tag": "section",
+      "top": 2522,
+      "height": 1052,
+      "words": 86,
+      "media": 1,
+      "middle": 26,
+      "heading": {
+       "text": "Picolés",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sobre.story",
+      "tag": "section",
+      "top": 3574,
+      "height": 1510,
+      "words": 90,
+      "media": 4,
+      "middle": 30,
+      "heading": {
+       "text": "Nossa história",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 27,
+      "textLeft": 20,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contato.contact",
+      "tag": "section",
+      "top": 5083,
+      "height": 826,
+      "words": 47,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "Venha nos visitar",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 20,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer-board",
+      "tag": "footer",
+      "top": 5909,
+      "height": 732,
+      "words": 38,
+      "media": 0,
+      "middle": 74,
+      "heading": {
+       "text": "O sorvete dos três corações, feito pela família Fa",
+       "size": 25,
+       "tag": "p"
+      },
+      "left": 32,
+      "right": 174,
+      "textLeft": 32,
+      "textRight": 174,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "O sorvete dos três corações",
+      "size": 58,
+      "top": 104,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 9
+     },
+     {
+      "x": 400,
+      "n": 1
+     },
+     {
+      "x": 494,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 11,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    1,
+    0.65,
+    0.84,
+    0.93,
+    0.87,
+    0.66,
+    0.92,
+    0.93,
+    0.93
+   ],
+   "motion": {
+    "elements": 23,
+    "css": 0,
+    "transitions": 23,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 7170,
+     "screens": 8.5,
+     "words": 386,
+     "img": 17,
+     "video": 0,
+     "canvas": 0,
+     "svg": 5,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 8,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "abacaxi_ao_vinho.jpeg",
+      "morango.jpeg",
+      "torta_alema.jpeg",
+      "banana_flambada.jpeg",
+      "morango.jpeg",
+      "torta_alema.jpeg",
+      "banana_flambada.jpeg",
+      "abacaxi_ao_vinho.jpeg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "O sorvete dos três corações",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 44,
+     "vw": 11.3,
+     "font": "Switzer",
+     "weight": 600,
+     "tracking": -0.04,
+     "leading": 0.96,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 100,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "O sorvete dos três corações",
+     "words": 5,
+     "lines": 2,
+     "size": 44,
+     "font": "Switzer"
+    },
+    "headings": [
+     {
+      "text": "O sorvete dos três corações",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 100,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Morango",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 658,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Nossos sorvetes",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 949,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Picolés da casa",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2768,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Morango",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3023,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "R$ 2,00",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3123,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Chocolate",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3221,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "R$ 2,00",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3321,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Coco com Abacaxi",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3419,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "R$ 2,00",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3519,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Limão",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3617,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "R$ 2,00",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3717,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Sabores sob encomenda",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3815,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Sob consulta",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 3915,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Nossa história",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4185,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Venha nos visitar",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5509,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "PAKILA",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.36,
+      "top": 6469,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Chamar no WhatsApp",
+      "words": 3,
+      "chars": 18,
+      "lines": 2,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Switzer",
+      "weight": 600,
+      "tracking": -0.025,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 6572,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 18,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 12,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Switzer",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      17,
+      22,
+      36,
+      44
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Switzer",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": -0.005,
+      "contrast": 7.7
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 44,
+      "vw": 11.3,
+      "font": "Switzer",
+      "text": "O sorvete dostrês corações"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.04,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f4f2",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.08,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#7a1f33",
+       "top": 72,
+       "hsl": {
+        "h": 347,
+        "s": 0.59,
+        "l": 0.3
+       }
+      },
+      {
+       "color": "#f4f4f2",
+       "top": 853,
+       "hsl": {
+        "h": 60,
+        "s": 0.08,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#16377e",
+       "top": 2672,
+       "hsl": {
+        "h": 221,
+        "s": 0.7,
+        "l": 0.29
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#141e33",
+       "share": 0.29
+      },
+      {
+       "color": "#d5e1fb",
+       "share": 0.28
+      },
+      {
+       "color": "#475066",
+       "share": 0.22
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.21
+      },
+      {
+       "color": "#f4f4f2",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#c82323",
+      "hsl": {
+       "h": 0,
+       "s": 0.7,
+       "l": 0.46
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 45,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Ir para o conteúdo",
+      "Ver sabores"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 8,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 5,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 3003
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.28
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "switzer"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 7170,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section#hero.hero",
+      "tag": "section",
+      "top": 72,
+      "height": 781,
+      "words": 37,
+      "media": 4,
+      "middle": 284,
+      "heading": {
+       "text": "O sorvete dos",
+       "size": 44,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 20,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sabores.showcase",
+      "tag": "section",
+      "top": 853,
+      "height": 1818,
+      "words": 55,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "Nossos sorvetes",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.frame.schedule__header",
+      "tag": "div",
+      "top": 2768,
+      "height": 179,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 250,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.frame.schedule__body",
+      "tag": "div",
+      "top": 3003,
+      "height": 990,
+      "words": 83,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 40,
+      "right": 45,
+      "textLeft": 40,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sobre.story",
+      "tag": "section",
+      "top": 4089,
+      "height": 1214,
+      "words": 90,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Nossa história",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 28,
+      "textLeft": 20,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contato.contact",
+      "tag": "section",
+      "top": 5303,
+      "height": 1105,
+      "words": 47,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Venha nos visitar",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 20,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer-board",
+      "tag": "footer",
+      "top": 6408,
+      "height": 762,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "PAKILA",
+       "size": 44,
+       "tag": "p"
+      },
+      "left": 28,
+      "right": 31,
+      "textLeft": 28,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "O sorvete dos três corações",
+      "size": 44,
+      "top": 100,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 11
+     },
+     {
+      "x": 136,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 12,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "side-scroll",
+   "width": 1440,
+   "message": "1 row(s) scroll sideways with content past their edge.",
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\desktop-page-01.jpg",
+    "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\tablet-page-01.jpg",
+    "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\mobile-page-01.jpg",
+    "C:\\Users\\fabri\\OneDrive\\Área de Trabalho\\ProjetoPakila\\.taste-skill\\after\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
