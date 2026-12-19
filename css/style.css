@@ -963,7 +963,7 @@ h1, h2, h3 {
 }
 
 /* ==========================================================================
-   SECTION 3: ABOUT: TEAM ON COLOUR TILES (PA, KI, LA)
+   SECTION 3: ABOUT: FAMILY PHOTO + PAKILA LOGO TILE
    ========================================================================== */
 .story {
   padding-block: var(--section-gap);
@@ -976,54 +976,46 @@ h1, h2, h3 {
 
 .story__tiles {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 36px 16px;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 36px 20px;
+  align-items: start;
 }
 
 .heart-tile__surface {
-  aspect-ratio: 4 / 5;
+  height: clamp(460px, 44vw, 620px);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 28px;
   overflow: hidden;
 }
 
-.heart-tile__surface--red {
-  background: var(--accent);
-  color: var(--accent-ink);
+.heart-tile__surface--photo {
+  background: var(--surface);
+  padding: 0;
 }
 
-.heart-tile__surface--blue {
-  background: var(--blue);
-  color: var(--blue-ink);
-}
-
-.heart-tile__surface--wine {
-  background: #4A1935;
-  color: var(--blue-ink);
+.heart-tile__surface--photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 6%;
 }
 
 .heart-tile__surface--cream {
   background: var(--surface);
+  padding: 28px;
 }
 
 .heart-tile__surface--cream img {
-  width: 82%;
+  width: min(76%, 340px);
   height: auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 50%;
 }
 
-.heart-tile__mark {
-  width: 78%;
-  height: auto;
-  display: block;
-}
-
 .heart-tile__name {
-  margin-top: 12px;
+  margin-top: 14px;
   font-size: var(--step-body);
   font-weight: 600;
   color: var(--ink);
@@ -1367,7 +1359,12 @@ h1, h2, h3 {
   }
 
   .story__tiles {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    gap: 28px 16px;
+  }
+
+  .heart-tile__surface {
+    height: clamp(340px, 48vw, 440px);
   }
 
   .contact__details {
@@ -1490,6 +1487,26 @@ h1, h2, h3 {
   .schedule__right {
     grid-column: 1 / 2;
     text-align: left;
+  }
+
+  .story__tiles {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .heart-tile__surface--photo {
+    height: auto;
+    aspect-ratio: 790 / 777;
+  }
+
+  .heart-tile__surface--cream {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    padding: 24px;
+  }
+
+  .heart-tile__surface--cream img {
+    width: min(58%, 220px);
   }
 
   .story__text {
