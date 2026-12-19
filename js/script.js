@@ -4,6 +4,23 @@
 
 document.documentElement.classList.add('js-ready');
 
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const siteHeader = document.getElementById('topo');
+
+// ---------- STICKY HEADER STACKING ON SCROLL ----------
+if (siteHeader) {
+  let lastScrolled = false;
+  const updateHeaderScroll = () => {
+    const isScrolled = window.scrollY > 40;
+    if (isScrolled !== lastScrolled) {
+      lastScrolled = isScrolled;
+      siteHeader.classList.toggle('is-scrolled', isScrolled);
+    }
+  };
+  updateHeaderScroll();
+  window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+}
+
 // ---------- MOBILE MENU ----------
 const menuToggle = document.getElementById('menuToggle');
 const mobileDrawer = document.getElementById('mobileDrawer');
@@ -12,12 +29,14 @@ if (menuToggle && mobileDrawer) {
   const closeDrawer = () => {
     mobileDrawer.hidden = true;
     menuToggle.setAttribute('aria-expanded', 'false');
+    if (siteHeader) siteHeader.classList.remove('is-menu-open');
   };
 
   menuToggle.addEventListener('click', () => {
     const willOpen = mobileDrawer.hidden;
     mobileDrawer.hidden = !willOpen;
     menuToggle.setAttribute('aria-expanded', String(willOpen));
+    if (siteHeader) siteHeader.classList.toggle('is-menu-open', willOpen);
   });
 
   mobileDrawer.querySelectorAll('a').forEach((link) => {
@@ -32,111 +51,73 @@ if (menuToggle && mobileDrawer) {
   });
 }
 
-// ---------- HERO ARC FLAVOR SELECTOR (LIVE THING #1) ----------
+// ---------- HERO 3D POINTER TILT & PARALLAX ----------
 const heroSection = document.getElementById('hero');
-const arcTrack = document.getElementById('arcTrack');
-const arcItems = arcTrack ? Array.from(arcTrack.querySelectorAll('.arc-item')) : [];
-const arcNameEl = document.getElementById('arcItemName');
-const arcFactEl = document.getElementById('arcItemFact');
-const orderFlavorSelect = document.getElementById('orderFlavor');
+const heroEmblemTilt = document.getElementById('heroEmblemTilt');
+const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-let activeArcIndex = 1;
+if (heroSection && heroEmblemTilt && finePointer && !reducedMotion) {
+  let targetRx = 0;
+  let targetRy = 0;
+  let targetTx = 0;
+  let targetTy = 0;
+  let currentRx = 0;
+  let currentRy = 0;
+  let currentTx = 0;
+  let currentTy = 0;
+  let rafId = null;
 
-function activateArcItem(index, shouldScroll = false) {
-  if (!arcItems.length) return;
-  const clamped = Math.max(0, Math.min(arcItems.length - 1, index));
-  activeArcIndex = clamped;
+  const animateTilt = () => {
+    const ease = 0.1;
+    currentRx += (targetRx - currentRx) * ease;
+    currentRy += (targetRy - currentRy) * ease;
+    currentTx += (targetTx - currentTx) * ease;
+    currentTy += (targetTy - currentTy) * ease;
 
-  arcItems.forEach((item, idx) => {
-    const selected = idx === clamped;
-    item.classList.toggle('is-active', selected);
-    item.setAttribute('aria-selected', String(selected));
+    heroEmblemTilt.style.transform =
+      `translate3d(${currentTx.toFixed(2)}px, ${currentTy.toFixed(2)}px, 0) ` +
+      `rotateX(${currentRx.toFixed(2)}deg) rotateY(${currentRy.toFixed(2)}deg)`;
+
+    const settled =
+      Math.abs(targetRx - currentRx) < 0.02 &&
+      Math.abs(targetRy - currentRy) < 0.02 &&
+      Math.abs(targetTx - currentTx) < 0.05 &&
+      Math.abs(targetTy - currentTy) < 0.05;
+
+    if (!settled) {
+      rafId = window.requestAnimationFrame(animateTilt);
+    } else {
+      rafId = null;
+    }
+  };
+
+  const scheduleTilt = () => {
+    if (!rafId) {
+      rafId = window.requestAnimationFrame(animateTilt);
+    }
+  };
+
+  heroSection.addEventListener('pointermove', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    const rect = heroSection.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+
+    const nx = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+    const ny = ((event.clientY - rect.top) / rect.height) * 2 - 1;
+
+    targetRy = nx * 6.5;
+    targetRx = -ny * 5;
+    targetTx = nx * 10;
+    targetTy = ny * 7;
+    scheduleTilt();
   });
 
-  const current = arcItems[clamped];
-  const bg = current.dataset.bg;
-  const name = current.dataset.name;
-  const fact = current.dataset.fact;
-
-  if (heroSection && bg) {
-    heroSection.style.setProperty('--hero-bg', bg);
-  }
-  if (arcNameEl && name) {
-    arcNameEl.textContent = name;
-  }
-  if (arcFactEl && fact) {
-    arcFactEl.textContent = fact;
-  }
-
-  // Sync chosen flavor into the WhatsApp order bar
-  if (orderFlavorSelect && name) {
-    const match = Array.from(orderFlavorSelect.options).find((opt) =>
-      opt.value.toLowerCase().includes(name.toLowerCase())
-    );
-    if (match) {
-      orderFlavorSelect.value = match.value;
-    }
-  }
-
-  if (shouldScroll && arcTrack) {
-    const targetLeft =
-      current.offsetLeft - arcTrack.clientWidth / 2 + current.clientWidth / 2;
-    arcTrack.scrollTo({ left: targetLeft, behavior: 'smooth' });
-  }
-}
-
-if (arcTrack && arcItems.length) {
-  arcItems.forEach((item, idx) => {
-    item.addEventListener('click', () => {
-      activateArcItem(idx, true);
-    });
-  });
-
-  arcTrack.addEventListener('keydown', (event) => {
-    if (event.key === 'ArrowRight') {
-      event.preventDefault();
-      activateArcItem(activeArcIndex + 1, true);
-    } else if (event.key === 'ArrowLeft') {
-      event.preventDefault();
-      activateArcItem(activeArcIndex - 1, true);
-    }
-  });
-
-  let scrollTimer = null;
-  arcTrack.addEventListener(
-    'scroll',
-    () => {
-      if (scrollTimer) window.clearTimeout(scrollTimer);
-      scrollTimer = window.setTimeout(() => {
-        const trackCenter = arcTrack.scrollLeft + arcTrack.clientWidth / 2;
-        let closestIdx = 0;
-        let minDist = Infinity;
-
-        arcItems.forEach((item, idx) => {
-          const itemCenter = item.offsetLeft + item.clientWidth / 2;
-          const dist = Math.abs(itemCenter - trackCenter);
-          if (dist < minDist) {
-            minDist = dist;
-            closestIdx = idx;
-          }
-        });
-
-        if (closestIdx !== activeArcIndex) {
-          activateArcItem(closestIdx, false);
-        }
-      }, 60);
-    },
-    { passive: true }
-  );
-
-  // Center initial active item (Morango at index 1) cleanly on load
-  window.requestAnimationFrame(() => {
-    const initial = arcItems[activeArcIndex] || arcItems[0];
-    if (initial) {
-      const targetLeft =
-        initial.offsetLeft - arcTrack.clientWidth / 2 + initial.clientWidth / 2;
-      arcTrack.scrollLeft = Math.max(0, targetLeft);
-    }
+  heroSection.addEventListener('pointerleave', () => {
+    targetRx = 0;
+    targetRy = 0;
+    targetTx = 0;
+    targetTy = 0;
+    scheduleTilt();
   });
 }
 
@@ -170,9 +151,10 @@ function enableDragScroll(container) {
 
 enableDragScroll(document.getElementById('dragRow'));
 
-// ---------- WHATSAPP ORDER COMPOSER (LIVE THING #2) ----------
+// ---------- WHATSAPP ORDER COMPOSER ----------
 const orderForm = document.getElementById('orderForm');
 const orderNameInput = document.getElementById('orderName');
+const orderFlavorSelect = document.getElementById('orderFlavor');
 
 if (orderForm && orderNameInput && orderFlavorSelect) {
   orderForm.addEventListener('submit', (event) => {
@@ -190,7 +172,6 @@ if (orderForm && orderNameInput && orderFlavorSelect) {
 
 // ---------- CHOREOGRAPHED SECTION REVEALS ----------
 const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (reducedMotion || !('IntersectionObserver' in window)) {
   revealEls.forEach((el) => el.classList.add('is-visible'));
