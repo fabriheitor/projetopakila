@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Sorvetes Pakila em Varre-Sai, RJ. Sorvetes artesanais de massa, picolés de fruta por R$ 2,00 e sabores sob encomenda pela família Fabri." />
   <title>Sorvetes Pakila, Varre-Sai, RJ</title>
+  <link rel="icon" type="image/png" href="fotos/favicon.png" />
+  <link rel="apple-touch-icon" href="fotos/logo.jpeg" />
 
   <link rel="preconnect" href="https://api.fontshare.com" />
   <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
@@ -35,7 +37,7 @@
 
         <div class="site-header__actions">
           <a href="#contato" class="btn btn--tactile btn--nav">Pedir agora</a>
-          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <button class="menu-toggle btn--tactile" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
             <span></span>
             <span></span>
           </button>
@@ -98,7 +100,9 @@
         <div class="showcase__aside">
           <div class="showcase__head">
             <h2 class="section-heading" data-reveal="line">Nossos sorvetes</h2>
-            <a href="#contato" class="text-link" data-reveal="fade">Encomendar sabor especial</a>
+            <div class="showcase__cta" data-reveal="fade">
+              <a href="#contato" class="btn btn--tactile btn--section">Encomendar sabor especial</a>
+            </div>
           </div>
           <div class="showcase__notes" data-reveal="fade">
             <p>Cada lote sai da nossa produção em Varre-Sai com frutas selecionadas e mesclas generosas de calda.</p>
@@ -322,7 +326,7 @@
               <option value="Sabor sob encomenda">Sabor sob encomenda</option>
             </select>
           </div>
-          <button type="submit" class="order-bar__submit">Pedir no WhatsApp</button>
+          <button type="submit" class="order-bar__submit btn--tactile">Pedir no WhatsApp</button>
         </form>
 
         <div class="order-bar__notes">
@@ -338,7 +342,7 @@
               href="https://www.google.com/maps/search/Rua+Felicíssimo+Faria+Salgado,+Varre-Sai,+RJ"
               target="_blank"
               rel="noopener"
-              class="contact__link"
+              class="btn btn--tactile btn--compact contact__cta"
             >Abrir no Google Maps</a>
           </div>
 
@@ -376,7 +380,7 @@
         href="https://wa.me/5522998160949?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Pakila%20e%20quero%20saber%20mais%20sobre%20os%20sabores!"
         target="_blank"
         rel="noopener"
-        class="tile tile--accent"
+        class="tile tile--accent btn--tactile"
       >
         <span class="tile__accent-title">Chamar no<br />WhatsApp</span>
         <svg class="tile__arrow" width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
