@@ -8,7 +8,7 @@
 
   <link rel="preconnect" href="https://api.fontshare.com" />
   <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
-  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -17,27 +17,29 @@
 
   <!-- ========== HEADER ========== -->
   <header class="site-header" id="topo">
-    <div class="frame site-header__inner">
-      <a href="#topo" class="brand" aria-label="Sorvetes Pakila, início">
-        <img src="fotos/logo.jpeg" alt="" class="brand__logo" width="44" height="44" />
-        <span class="brand__name">Sorvetes Pakila</span>
-      </a>
+    <div class="site-header__bar">
+      <div class="frame site-header__inner">
+        <a href="#topo" class="brand" aria-label="Sorvetes Pakila, início">
+          <img src="fotos/logo.jpeg" alt="" class="brand__logo" width="50" height="50" />
+          <span class="brand__name">Sorvetes Pakila</span>
+        </a>
 
-      <nav class="site-nav" aria-label="Menu principal">
-        <ul class="site-nav__list">
-          <li><a href="#sabores">Sabores</a></li>
-          <li><a href="#picoles">Picolés</a></li>
-          <li><a href="#sobre">História</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
-      </nav>
+        <nav class="site-nav" aria-label="Menu principal">
+          <ul class="site-nav__list">
+            <li><a href="#sabores">Sabores</a></li>
+            <li><a href="#picoles">Picolés</a></li>
+            <li><a href="#sobre">História</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
 
-      <div class="site-header__actions">
-        <a href="#contato" class="btn btn--nav">Pedir agora</a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
-          <span></span>
-          <span></span>
-        </button>
+        <div class="site-header__actions">
+          <a href="#contato" class="btn btn--tactile btn--nav">Pedir agora</a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
     </div>
 
@@ -47,88 +49,46 @@
         <li><a href="#picoles" class="mobile-drawer__link">Picolés</a></li>
         <li><a href="#sobre" class="mobile-drawer__link">História</a></li>
         <li><a href="#contato" class="mobile-drawer__link">Contato</a></li>
+        <li class="mobile-drawer__cta">
+          <a href="#contato" class="btn btn--tactile btn--full">Pedir agora</a>
+        </li>
       </ul>
     </nav>
   </header>
 
   <main id="conteudo">
-    <!-- ========== HERO: LINE-UP ON AN ARC ========== -->
-    <section class="hero" id="hero" data-flavor="morango">
-      <div class="frame hero__top">
-        <div class="hero__copy">
-          <h1 class="hero__title" data-reveal="line">O sorvete dos<br />três corações</h1>
-          <p class="hero__lead" data-reveal="fade">
+    <!-- ========== HERO: 3D TACTILE SHOWCASE ========== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="frame hero__layout">
+        <div class="hero__visual">
+          <div class="hero__emblem-stage" id="heroEmblemStage">
+            <div class="hero__emblem-tilt" id="heroEmblemTilt">
+              <div class="hero__emblem-float">
+                <img
+                  src="fotos/hero-3d-pakila.png"
+                  alt="Emblema 3D Sorvetes Pakila com três corações vermelhos PA, KI e LA, picolés e frutas flutuantes"
+                  class="hero__emblem-img"
+                  width="1752"
+                  height="1150"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__content">
+          <h1 class="hero__title">O sorvete dos<br />três corações</h1>
+          <p class="hero__lead">
             Sorveteria familiar em Varre-Sai, RJ. Massas batidas na fábrica com fruta e calda artesanal, além de picolés a R$&nbsp;2,00.
           </p>
+          <div class="hero__actions">
+            <a href="#sabores" class="btn btn--tactile btn--hero">Ver sabores</a>
+          </div>
         </div>
-        <div class="hero__cta-wrap" data-reveal="fade">
-          <a href="#sabores" class="btn btn--primary">Ver sabores</a>
-        </div>
-      </div>
-
-      <div class="hero__stage">
-        <div class="arc-track" id="arcTrack" role="listbox" aria-label="Sabores em destaque na fábrica" tabindex="0">
-          <button
-            type="button"
-            class="arc-item"
-            role="option"
-            aria-selected="false"
-            data-flavor-id="abacaxi-ao-vinho"
-            data-name="Abacaxi ao Vinho"
-            data-fact="Massa suave com pedacinhos de abacaxi e redução de vinho."
-            data-bg="#4A1935"
-          >
-            <img src="fotos/abacaxi_ao_vinho.jpeg" alt="Sorvete de Abacaxi ao Vinho com pedaços da fruta" width="900" height="1200" />
-          </button>
-
-          <button
-            type="button"
-            class="arc-item is-active"
-            role="option"
-            aria-selected="true"
-            data-flavor-id="morango"
-            data-name="Morango"
-            data-fact="Morangos frescos e calda natural de fruta, batidos na fábrica."
-            data-bg="#7A1F33"
-          >
-            <img src="fotos/morango.jpeg" alt="Sorvete de Morango com calda de fruta na caixa da fábrica" width="900" height="1200" />
-          </button>
-
-          <button
-            type="button"
-            class="arc-item"
-            role="option"
-            aria-selected="false"
-            data-flavor-id="torta-alema"
-            data-name="Torta Alemã"
-            data-fact="Creme amanteigado mesclado com calda intensa de chocolate."
-            data-bg="#2E211B"
-          >
-            <img src="fotos/torta_alema.jpeg" alt="Sorvete de Torta Alemã mesclado com chocolate" width="1200" height="1600" />
-          </button>
-
-          <button
-            type="button"
-            class="arc-item"
-            role="option"
-            aria-selected="false"
-            data-flavor-id="banana-flambada"
-            data-name="Banana Flambada"
-            data-fact="Doce caseiro de banana caramelizada em massa cremosa."
-            data-bg="#5C3515"
-          >
-            <img src="fotos/banana_flambada.jpeg" alt="Sorvete de Banana Flambada com caramelo" width="900" height="1200" />
-          </button>
-        </div>
-
-        <div class="frame hero__caption" aria-live="polite">
-          <p class="hero__item-name" id="arcItemName">Morango</p>
-          <p class="hero__item-fact" id="arcItemFact">Morangos frescos e calda natural de fruta, batidos na fábrica.</p>
-        </div>
-      </div>
-
-      <div class="frame hero__mobile-cta">
-        <a href="#sabores" class="btn btn--primary btn--full">Ver sabores</a>
       </div>
     </section>
 
